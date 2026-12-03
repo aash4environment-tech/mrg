@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3b101c">
+<title>Dr. Megha & Jaimin | Wedding Celebration</title>
+<style>
+:root{--wine:#3b101c;--wine2:#5a1b2b;--gold:#c9a45c;--pale:#f8f0df;--ink:#321b1e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:94vh;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(31,7,14,.58),rgba(31,7,14,.88)),url('assets/couple-portrait.jpg') center 38%/cover;position:relative;padding:40px 18px}
+.frame{border:1px solid rgba(224,190,119,.85);outline:1px solid rgba(224,190,119,.35);outline-offset:8px;padding:42px 28px;max-width:760px;width:min(100%,760px);background:rgba(48,11,22,.24);backdrop-filter:blur(2px)}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#f1dba9;font-size:12px}.hero h1{font-size:clamp(42px,8vw,82px);font-weight:400;line-height:1.02;margin:22px 0 10px;color:#f5dfae}.amp{font-style:italic;color:#fff}.hero p{font-size:18px;letter-spacing:2px;margin:14px 0}.date{font-size:17px;color:#f1dba9;letter-spacing:3px;margin-top:28px}
+nav{position:sticky;top:0;z-index:5;background:var(--wine);display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:14px 10px;box-shadow:0 3px 14px #1b071044}nav a{color:#f5dfae;text-decoration:none;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+section{padding:72px 20px;max-width:1080px;margin:auto}.section-title{text-align:center;color:var(--wine);font-size:clamp(30px,5vw,44px);font-weight:400;margin:0 0 10px}.ornament{text-align:center;color:var(--gold);font-size:22px;margin:0 0 34px}.intro{text-align:center;max-width:720px;margin:auto;font-size:18px;line-height:1.8}
+.couple-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.couple-grid img{width:100%;height:330px;object-fit:cover;border:5px solid white;box-shadow:0 8px 24px #3b101c20}
+.events{background:#fffaf0;border-top:1px solid #e6d6b7;border-bottom:1px solid #e6d6b7;max-width:none}.events-inner{max-width:980px;margin:auto}.day{background:#fff;border:1px solid #e3d1ac;margin:18px 0;padding:24px 26px;box-shadow:0 7px 20px #3b101c0c}.day h3{text-align:center;color:var(--wine);font-size:24px;font-weight:400;margin:0 0 18px}.event{display:grid;grid-template-columns:125px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid #eee4d3}.event:last-child{border:0}.time{color:#956d2c;font-weight:bold;letter-spacing:.5px}.event strong{color:var(--wine);font-size:18px}.event small{display:block;color:#6e5b52;margin-top:5px;font-family:Arial,sans-serif}
+.venue-card{display:grid;grid-template-columns:1fr 190px;gap:26px;align-items:center;background:#fff;border:1px solid #e3d1ac;padding:26px}.venue-card h3{color:var(--wine);font-size:25px;font-weight:400;margin:0 0 8px}.venue-card p{line-height:1.7}.venue-card img{width:100%;max-width:180px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-block;padding:12px 19px;background:var(--wine);color:#f7e5bd;text-decoration:none;border:1px solid var(--gold);font:14px Arial,sans-serif;letter-spacing:.4px}.btn.alt{background:transparent;color:var(--wine)}
+.family{text-align:center;line-height:1.9;font-size:17px}.family strong{color:var(--wine)}
+footer{text-align:center;background:var(--wine);color:#f4dfb4;padding:38px 18px;line-height:1.8}.music{position:fixed;right:18px;bottom:18px;z-index:10;border:1px solid var(--gold);background:var(--wine);color:#f6dfae;border-radius:40px;padding:13px 17px;box-shadow:0 5px 20px #0003;cursor:pointer;font-size:14px}
+.lang{position:fixed;left:16px;bottom:18px;z-index:10;border:1px solid var(--gold);background:#fff8e9;color:var(--wine);border-radius:30px;padding:10px 14px;cursor:pointer}
+.gujarati{display:none}body.gu .english{display:none}body.gu .gujarati{display:block}
+@media(max-width:650px){.frame{padding:34px 18px}.couple-grid{grid-template-columns:1fr 1fr}.couple-grid img{height:230px}.couple-grid img:last-child{grid-column:1/-1;height:270px}.venue-card{grid-template-columns:1fr;text-align:center}.venue-card img{margin:auto}.event{grid-template-columns:95px 1fr}.time{font-size:13px}.day{padding:20px 16px}nav{gap:14px}nav a{font-size:11px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="frame">
+  <div class="eyebrow english">With the blessings of our families</div>
+  <div class="eyebrow gujarati">પરિવારજનોના આશીર્વાદ સાથે</div>
+  <h1>Dr. Megha<br><span class="amp">&</span><br>Jaimin</h1>
+  <p class="english">A Royal Celebration of Love & Togetherness</p>
+  <p class="gujarati">પ્રેમ અને સાથના પવિત્ર બંધનની ઉજવણી</p>
+  <div class="date">FRIDAY · 29 JANUARY 2027</div>
+ </div>
+</header>
+<nav><a href="#story">Our Celebration</a><a href="#events">Schedule</a><a href="#venue">Venue</a><a href="#family">Family</a></nav>
+<section id="story">
+ <h2 class="section-title english">A New Chapter Begins</h2><h2 class="section-title gujarati">નવા જીવનની શુભ શરૂઆત</h2>
+ <div class="ornament">❦ ✦ ❦</div>
+ <p class="intro english">Together with our families, we invite you to join us as we celebrate the wedding of <strong>Dr. Megha</strong> and <strong>Jaimin</strong>. Your presence and blessings will make our special moments even more memorable.</p>
+ <p class="intro gujarati">અમારા પરિવારજનો સાથે, ડૉ. મેઘા અને જૈમિનના શુભ લગ્ન પ્રસંગે આપ સહપરિવાર પધારી અમને આશીર્વાદ આપશો તેવી હાર્દિક વિનંતી.</p>
+ <div class="couple-grid">
+  <img src="assets/couple-portrait.jpg" alt="Dr. Megha and Jaimin">
+  <img src="assets/couple-traditional.jpg" alt="The couple together">
+  <img src="assets/couple-celebration.jpg" alt="Wedding couple">
+ </div>
+</section>
+<div class="events" id="events"><div class="events-inner"><section>
+ <h2 class="section-title english">Wedding Festivities</h2><h2 class="section-title gujarati">લગ્ન પ્રસંગો</h2><div class="ornament">✧ ❖ ✧</div>
+ <div class="day">
+  <h3>Thursday · 28 January 2027</h3>
+  <div class="event"><div class="time">10:20 AM</div><div><strong>Ganesh Sthapna</strong><small>At residence · 3, Vallabhnagar, Bhuravav, near Ankur School, Godhra</small></div></div>
+  <div class="event"><div class="time">12:15 PM</div><div><strong>Mandap Muhurat</strong></div></div>
+  <div class="event"><div class="time">1:15 PM</div><div><strong>Grahshanti</strong></div></div>
+  <div class="event"><div class="time">4:00 PM</div><div><strong>Pithi</strong></div></div>
+  <div class="event"><div class="time">7:30 PM</div><div><strong>Raas-Garba</strong></div></div>
+ </div>
+ <div class="day">
+  <h3>Friday · 29 January 2027</h3>
+  <div class="event"><div class="time">11:00 AM</div><div><strong>Jaan Aagman</strong></div></div>
+  <div class="event"><div class="time">11:30 AM onwards</div><div><strong>Swadisht Bhojan</strong></div></div>
+  <div class="event"><div class="time">12:15 PM</div><div><strong>Hasta Melap</strong></div></div>
+ </div>
+</section></div></div>
+<section id="venue">
+ <h2 class="section-title english">The Wedding Venue</h2><h2 class="section-title gujarati">લગ્ન સ્થળ</h2><div class="ornament">✦</div>
+ <div class="venue-card"><div><h3>Motibag Party Plot</h3><p>Saint Arnold Road,<br>Godhra, Gujarat, India</p><p class="english">We look forward to welcoming you.</p><p class="gujarati">આપની ઉપસ્થિતિની આતુરતાપૂર્વક રાહ જોઈશું.</p><div class="actions"><a class="btn" href="https://maps.app.goo.gl/APJVoTCCHXvyghPG7" target="_blank" rel="noopener">Open Venue Map ↗</a><a class="btn alt" href="#events">View Schedule</a></div></div><div><img src="assets/venue-map-qr.png" alt="Scan for venue location"></div></div>
+</section>
+<section id="family">
+ <h2 class="section-title english">With Best Compliments</h2><h2 class="section-title gujarati">સ્નેહાધીન</h2><div class="ornament">❦</div>
+ <div class="family"><strong>Shri Jayantibhai Lakhubhai Patel</strong><br><strong>Smt. Kusumben Jayantibhai Patel</strong><br><br><strong>Shri Aashutosh Jayantibhai Patel & Smt. Lipi Aashutosh Patel</strong><br><strong>Shri Akhil Sureshbhai Patel</strong></div>
+ <div style="text-align:center;margin-top:26px"><a class="btn" id="share" href="#">Share Invitation on WhatsApp</a></div>
+</section>
+<footer><div class="eyebrow">Dr. Megha & Jaimin</div><div class="english">Your blessings are the most precious gift.</div><div class="gujarati">આપના આશીર્વાદ એ જ અમારો અમૂલ્ય ઉપહાર છે.</div></footer>
+<button class="lang" id="langBtn">ગુજરાતી</button>
+<button class="music" id="musicBtn">♫ Play Shehnai</button>
+<audio id="bgMusic" src="assets/original-shehnai-inspired-loop.wav" loop preload="none"></audio>
+<script>
+const audio=document.getElementById('bgMusic'),musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicBtn.textContent='Ⅱ Pause Music'}catch(e){musicBtn.textContent='Tap to Play ♫'}}else{audio.pause();musicBtn.textContent='♫ Play Shehnai'}});
+document.getElementById('langBtn').addEventListener('click',()=>{document.body.classList.toggle('gu');document.getElementById('langBtn').textContent=document.body.classList.contains('gu')?'English':'ગુજરાતી'});
+const invite='You are warmly invited to celebrate the wedding of Dr. Megha & Jaimin on Friday, 29 January 2027 at Motibag Party Plot, Saint Arnold Road, Godhra, Gujarat. Wedding events begin on 28 January 2027. Venue map: https://maps.app.goo.gl/APJVoTCCHXvyghPG7';
+document.getElementById('share').href='https://wa.me/?text='+encodeURIComponent(invite);
+</script>
+</body></html>
